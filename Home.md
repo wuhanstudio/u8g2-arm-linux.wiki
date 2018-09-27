@@ -105,8 +105,7 @@ Change cross-compiler in Makefile according to your board.
 	# OrangePi Zero:      arm-none-linux-gnueabihf-gcc
 	# NanoPi NEO:         arm-none-linux-gnueabihf-gcc
 	# NanoPi NEO Plus 2:  arm-none-linux-gnueabihf-gcc
-	
-        # C-SKY:              csky-linux-gcc
+	# C-SKY:              csky-linux-gcc
 
 	CC = arm-none-linux-gnueabihf-gcc
 
