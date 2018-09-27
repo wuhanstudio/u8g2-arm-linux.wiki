@@ -4,11 +4,14 @@
 
 - [U8g2 on ARM Linux](#u8g2-on-arm-linux)
     - [Todo list](#todo-list)
-    - [Software I2C](#todo)
-    - [Hardware I2C](#gallery)
-    - [Software SPI](#how-to-compile)
-    - [Hardware I2C](#how-to-run)
-    - [GPIO & Delay](#limitations)
+    - [Pre-configuration]
+        - [Software I2C](#software-i2c)
+        - [Hardware I2C](#hardware-i2c)
+        - [Software SPI](#software-spi)
+        - [Hardware I2C](#hardware-spi)
+        - [GPIO and Delay](#gpio-and-delay)
+    - [How to compile](#how-to-compile)
+    - [How to run](#how-to-run)
     - [Related Projects](#related-projects)
     - [Contact](#contact)
 
@@ -22,7 +25,7 @@
 [&nbsp;&nbsp;] Software SPI  
 [&nbsp;&nbsp;] GPIO & Delay  
 
-## Software I2C
+### Software I2C
 
 **[1] Linux Kernel**
 
@@ -48,7 +51,7 @@ Select following options:
 
 **[3] Make sure i2c devices are accessible**
 
-    $ls /dev/i2c-*
+`$ls /dev/i2c-*`
 
 ## Hardware I2C
 
@@ -80,9 +83,64 @@ Select following options:
 
     Coming Soon
 
-## GPIO & Delay
+## GPIO and Delay
 
     Coming Soon
+
+## How to compile
+
+First, clone this repo:  
+
+`$ git clone https://github.com/wuhanstudio/u8g2-arm-linux.git`
+
+`$ cd u8g2-arm-linux`
+
+Change cross-compiler in Makefile according to your board.
+
+	# Chosse proper compiler for your PI
+	# NanoPi:             arm-none-linux-gnueabi-gcc
+	# Raspberry Pi Zero:  arm-none-linux-gnueabi-gcc
+
+	# Raspberry Pi 2:     arm-none-linux-gnueabihf-gcc
+	# OrangePi Zero:      arm-none-linux-gnueabihf-gcc
+	# NanoPi NEO:         arm-none-linux-gnueabihf-gcc
+	# NanoPi NEO Plus 2:  arm-none-linux-gnueabihf-gcc
+	
+        # C-SKY:              csky-linux-gcc
+
+	CC = arm-none-linux-gnueabihf-gcc
+
+For cross-compile:
+
+	arm-none-linux-gnueabi-gcc   for armv6  
+	arm-none-linux-gnueabihf-gcc for armv7
+
+For native-compile (compile on your board), simply use:
+	
+	CC = gcc
+
+Finally, time to compile:
+
+`$ make`
+
+## How to run
+
+Before running, you can check your I2C graphic devices using i2c-tools: 
+
+`$ sudo apt-get install i2c-tools`  
+
+List your devices:
+
+`$ ls /dev/i2c*`  
+`/dev/i2c-0  /dev/i2c-1`
+
+Probe your devices on bus 0:
+
+`$ i2cdetect -y -r 0`
+
+Now, execute:
+
+`$ bin/i2c-oled`
 
 ## Related Projects
 
