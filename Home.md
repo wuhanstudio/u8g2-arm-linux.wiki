@@ -20,10 +20,10 @@
 ## Todo List
 
 [●] Hardware I2C  
-[&nbsp;&nbsp;] Hardware SPI  
+[●] Hardware SPI  
 [●] Software I2C  
-[&nbsp;&nbsp;] Software SPI  
-[&nbsp;&nbsp;] GPIO & Delay  
+[●] Software SPI  
+[●] GPIO & Delay  
 
 ### Software I2C
 
