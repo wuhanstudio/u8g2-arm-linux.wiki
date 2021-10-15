@@ -151,4 +151,4 @@ Now, execute:
 
 * Author：Wu Han
 * Homepage：http://wuhanstudio.cc
-* Email：wuhanstudio@hust.edu.cn
+* Email：wuhanstudios@gmail.com
