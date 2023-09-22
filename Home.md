@@ -9,9 +9,8 @@
         - [Hardware I2C](#hardware-i2c)
         - [Software SPI](#software-spi)
         - [Hardware I2C](#hardware-spi)
-        - [GPIO and Delay](#gpio-and-delay)
     - [How to compile](#how-to-compile)
-    - [How to run](#how-to-run)
+    - [How to run](#run-examples)
     - [Related Projects](#related-projects)
     - [Contact](#contact)
 
@@ -118,7 +117,7 @@ Finally, time to compile:
 
 `$ make`
 
-## Running Examples
+## Run Examples
 
 Before running, you can check your I2C graphic devices using i2c-tools: 
 
