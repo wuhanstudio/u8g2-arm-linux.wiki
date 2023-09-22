@@ -26,7 +26,7 @@
 [●] Better build system  
 [●] Upstream the port  
 [●] Replace sysfs with gpiod  
-[  ] Benchmark  
+[&nbsp; ] Benchmark  
 
 ### Software I2C
 
