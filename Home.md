@@ -3,7 +3,6 @@
 <!-- TOC -->
 
 - [U8g2 on ARM Linux](#u8g2-on-arm-linux)
-    - [Todo list](#todo-list)
     - Pre-configuration
         - [Software I2C](#software-i2c)
         - [Hardware I2C](#hardware-i2c)
