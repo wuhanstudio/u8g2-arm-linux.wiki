@@ -11,8 +11,6 @@
         - [Hardware I2C](#hardware-spi)
     - [How to compile](#how-to-compile)
     - [How to run](#run-examples)
-    - [Related Projects](#related-projects)
-    - [Contact](#contact)
 
 <!-- /TOC -->
 
