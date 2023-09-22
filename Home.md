@@ -115,26 +115,36 @@ For native-compile (compile on your board), simply use:
 
 Finally, time to compile:
 
-`$ make`
+```
+$ make
+```
 
 ## Run Examples
 
 Before running, you can check your I2C graphic devices using i2c-tools: 
 
-`$ sudo apt-get install i2c-tools`  
+```
+$ sudo apt-get install i2c-tools
+```
 
 List your devices:
 
-`$ ls /dev/i2c*`  
-`/dev/i2c-0  /dev/i2c-1`
+```
+$ ls /dev/i2c*
+/dev/i2c-0  /dev/i2c-1
+```
 
 Probe your devices on bus 1:
 
-`$ i2cdetect -y -r 1`
+```
+$ i2cdetect -y -r 1
+```
 
 Now, execute:
 
-`$ sudo ./bin/u8g2_hw_i2c`
+```
+$ sudo ./bin/u8g2_hw_i2c
+```
 
 ## Related Projects
 
