@@ -83,15 +83,11 @@ Select following options:
 
     Coming Soon
 
-## GPIO and Delay
-
-    Coming Soon
-
 ## How to compile
 
 First, clone this repo:  
 
-`$ git clone https://github.com/wuhanstudio/u8g2-arm-linux.git`
+`$ git clone --recursive https://github.com/wuhanstudio/u8g2-arm-linux.git`
 
 `$ cd u8g2-arm-linux`
 
@@ -122,7 +118,7 @@ Finally, time to compile:
 
 `$ make`
 
-## How to run
+## Running Examples
 
 Before running, you can check your I2C graphic devices using i2c-tools: 
 
@@ -133,13 +129,13 @@ List your devices:
 `$ ls /dev/i2c*`  
 `/dev/i2c-0  /dev/i2c-1`
 
-Probe your devices on bus 0:
+Probe your devices on bus 1:
 
-`$ i2cdetect -y -r 0`
+`$ i2cdetect -y -r 1`
 
 Now, execute:
 
-`$ bin/i2c-oled`
+`$ sudo ./bin/u8g2_hw_i2c`
 
 ## Related Projects
 
