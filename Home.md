@@ -52,9 +52,11 @@ Select following options:
         #size-cells = <0>;
     };
 
-**[3] Make sure i2c devices are accessible**
+**[3] Make sure i2c devices are available**
 
-`$ls /dev/i2c-*`
+```
+$ls /dev/i2c-*
+```
 
 ## Hardware I2C
 
