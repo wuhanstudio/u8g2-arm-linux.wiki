@@ -86,11 +86,12 @@ Select following options:
 
 First, clone this repo:  
 
-`$ git clone --recursive https://github.com/wuhanstudio/u8g2-arm-linux.git`
+```
+$ git clone --recursive https://github.com/wuhanstudio/u8g2-arm-linux.git
+$ cd u8g2-arm-linux
+```
 
-`$ cd u8g2-arm-linux`
-
-Change cross-compiler in Makefile according to your board.
+Change cross-compiler in according to your board.
 
 	# Chosse proper compiler for your PI
 	# NanoPi:             arm-linux-gnueabi-gcc
@@ -104,19 +105,23 @@ Change cross-compiler in Makefile according to your board.
 
 	CC = arm-linux-gnueabihf-gcc
 
-For cross-compile:
+For example:
 
 	arm-none-linux-gnueabi-gcc   for armv6  
 	arm-none-linux-gnueabihf-gcc for armv7
 
 For native-compile (compile on your board), simply use:
-	
+
 	CC = gcc
 
 Finally, time to compile:
 
 ```
-$ make
+# Build source with GPIO character device
+$ make CPPFLAGS=-DPERIPHERY_GPIO_CDEV_SUPPORT=1 CC=gcc CXX=g++
+
+# Build source with GPIO sysfs (legacy)
+$ make CC=gcc CXX=g++
 ```
 
 ## Run Examples
