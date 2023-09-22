@@ -20,7 +20,13 @@
 [●] Hardware SPI  
 [●] Software I2C  
 [●] Software SPI  
-[●] GPIO & Delay  
+[●] 8080 mode  
+[●] Add C++ wrapper  
+[●] Faster GPIO by tracking fd  
+[●] Better build system  
+[●] Upstream the port  
+[●] Replace sysfs with gpiod  
+[  ] Benchmark  
 
 ### Software I2C
 
